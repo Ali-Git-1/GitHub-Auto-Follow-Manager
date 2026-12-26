@@ -18,8 +18,10 @@ async function main() {
     }
 
     await syncFollowers();
+
+    console.log("🎉 Execution completed successfully!");
   } catch (error) {
-    console.error("\n❌ Synchronization failed:", error.message);
+    console.error("\n❌ Application failed:", error.message);
     process.exitCode = 1;
   }
 }
